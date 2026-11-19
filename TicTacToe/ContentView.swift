@@ -8,10 +8,10 @@
 import SwiftUI
 
 struct ContentView: View {
-    @State private var moves = Array(repeating: "", count: 9)
-    @State private var xTurn = true
-    @State private var gameOver = false
-    @State private var winMessage = ""
+    @State private var move = Array(repeating: "", count: 9)
+    @State private var xsTurn = true
+    @State private var gameIsOver = false
+    @State private var winMsg = ""
 
     var body: some View {
         VStack {
